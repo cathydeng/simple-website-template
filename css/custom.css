@@ -9,11 +9,35 @@ body{
 
 header {
     text-align: center;
+    background-color: aliceblue;
 }
 
 h2{
     color: blue;
     padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+section.agenda{
+    color: darkblue;
+    text-align: center;
+}
+
+section.palestrantes{
+    background-color: lightcyan;
+}
+
+footer{
+    background-color: aliceblue;
+}
+
+nav ul {
+  list-style-type: none; /* Removes the bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex; /* This is the key line! */
+  justify-content: center;
+  gap: 20px; /* Adds space between items */
 }
 
 .colored-header{

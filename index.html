@@ -26,59 +26,55 @@
     <link href="css/custom.css" rel="stylesheet">
 
   </head>
-
+<body>
   <header>
     <h1>DevOps Summit</h1>
     <nav>
       <ul>
-      <h2><a>Agenda</a></h2>
-      <h2><a>Contatos</a></h2>
+        <li><h2>Agenda</h2></li>
+        <li><h2>Palestrantes</h2></li>
+        <li><h2>Contato</h2></li>
       </ul>
     </nav>
   </header>
 
-  <body>
-    <div class="container-fluid colored-header">
+  <main>
+    <section class="agenda">
         <div class="row">
           <div class="col-sm-12">
-            <h1>Simple Website Template</h1>
-            <h4>How to make a website quickly, using github pages</h4>
+            <ul>
+            <h2>Agenda do evento:</h2>
+            <span class="circle">1</span>Python e Big Data<br>
+            <span class="circle">2</span>O futuro da inteligência artificial<br>
+            <span class="circle">3</span>Tendências no sistema financeiro
+            </ul>
           </div>
         </div>
-    </div>
-
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <p class="h3 step">
-            <span class="circle">3</span>
-            Tweak stuff to your heart's content
-          </p>
-          <p class="step-detail"><strong>HOW TO EDIT FILES</strong></p>
-          <p class="step-detail">
-            Within your simple-website-template repo on github (https://github.com/[YOUR USERNAME]/simple-website-template), you'll see <code>index.html</code>, a folder called <code>css/</code> with <code>custom.css</code> inside it, and <code>README.md</code> (whenever a repo has a README.md inside it, github displays it on the repo page below the file list). You can click the files to see their contents, and click the <i class="fa fa-pencil"></i> icon to edit your code, in your browser!
-          </p>
-          <p class="step-detail"><strong>HOW TO 'SAVE' YOUR CHANGES</strong></p>
-          <p class="step-detail">
-            When you're happy with what you have, you'll need to commit your changes. Think of committing as saving. Each time you make a commit on github, you can put a message saying what you did - in the future, you can see each of your commits, and how your files changed (version control! yay). When you commit, see step 4!
-          </p>
-          <p class="step-detail"><strong>PREVIEWING YOUR CHANGES</strong></p>
-          <p class="step-detail">
-            You'll probably want to see what your website will look like, without blindly tweaking html/css - after all, coding is mostly an exercise in trial & error. This is where codepen comes in - coding in a browser! You can <a href="http://codepen.io/pen/" target="blank">create a new 'pen'</a>, copy over your html & css, and see the result. Try deleting everything within the <code>&lt;body&gt;</code> tag in the html and making something completely new?
-          </p>
-
-          <p class="h3 step">
-            <span class="circle">4</span>
-            See the changes on your website! Instant gratification!
-          </p>
-          <p class="step-detail">
-            <i class="fa fa-link"></i> https://[YOUR USERNAME].github.io/simple-website-template</li>
-          </p>
+    </section>
+    <section class="palestrantes">
+        <div class="row">
+          <div class="col-sm-12">
+            <ul>
+            <h2>Nossos palestrantes :</h2>
+            <span class="circle">1</span>Rafael Leal Martins<br>
+            <span class="circle">2</span>Juliana Paula Felix<br>
+            <span class="circle">3</span>Fernando Gonçalves Abadia
+            </ul>
+          </div>
         </div>
-      </div>
-    </div>
-
-
-  </body>
-
+    </section>
+    <footer>
+      <h4><center>© 2025 DevOps Summit</center>
+         <nav>
+            <ul>
+              <li><h4>Instagram</h4></li>
+              <li><h4>Facebook</h4></li>
+              <li><h4>Twitter</h4></li>
+            </ul>
+          </nav>
+      </h4>
+    </footer>
+  </main>
+  <script src="analytics.js"></script>
+</body>
 </html>
