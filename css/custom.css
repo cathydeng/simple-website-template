@@ -3,6 +3,29 @@ img{
     margin: 10px;
 }
 
+body{
+    background-color: beige;
+}
+
+header {
+    text-align: center;
+}
+
+h2{
+    color: darkgreen;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+nav ul {
+  list-style-type: none; /* Removes the bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex; /* This is the key line! */
+  justify-content: flex-start; /* Aligns items to the start of the container */
+  gap: 20px; /* Adds space between items */
+}
+
 .colored-header{
     background-color: #e3ebee;
     margin-bottom: 30px;
