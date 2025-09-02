@@ -3,6 +3,19 @@ img{
     margin: 10px;
 }
 
+body{
+    background-color: beige;
+}
+
+header {
+    text-align: center;
+}
+
+h2{
+    color: blue;
+    padding-bottom: 10px;
+}
+
 .colored-header{
     background-color: #e3ebee;
     margin-bottom: 30px;
