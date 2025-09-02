@@ -17,6 +17,15 @@ h2{
     text-transform: uppercase;
 }
 
+section.agenda{
+    color: darkblue;
+    text-align: center;
+}
+
+section.palestrantes{
+    background-color: lightcyan;
+}
+
 nav ul {
   list-style-type: none; /* Removes the bullet points */
   margin: 0;
